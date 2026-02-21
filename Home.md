@@ -28,7 +28,7 @@ With all the same implementation as Breakthough.
 
 # Basic Script
 
-gdscript
+```gdscript
 extends Playables
 
 func _ready() -> void:
