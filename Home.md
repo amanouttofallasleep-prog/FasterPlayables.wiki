@@ -29,20 +29,20 @@ With all the same implementation as Breakthough.
 
 # Basic Script
 
-`extends Playables`
+```extends Playables```
 
-	`# Called when the node enters the scene tree for the first time.`
-`func _ready() -> void:`
-	`init()`
-	`Input.mouse_mode = Input.MOUSE_MODE_CAPTURED`
+	```# Called when the node enters the scene tree for the first time.```
+```func _ready() -> void:```
+	```init()```
+	```Input.mouse_mode = Input.MOUSE_MODE_CAPTURED```
 
-`func _process(delta: float) -> void:`
-	`SetInputDirection(Input.get_vector("LeftSide", "RightSide", "Forwards", "Backwards"))`
-	`SetCrouchFlag(Input.is_action_pressed("Crouch"))`
-	`SetJumpFlag(Input.is_action_pressed("Jump"))`
-	`SetSprintFlag(Input.is_action_pressed("Sprint"))`
-	`PhysTick(delta, 0)`
-`
+```func _process(delta: float) -> void:```
+	```SetInputDirection(Input.get_vector("LeftSide", "RightSide", "Forwards", "Backwards"))```
+	```SetCrouchFlag(Input.is_action_pressed("Crouch"))```
+	```SetJumpFlag(Input.is_action_pressed("Jump"))```
+	```SetSprintFlag(Input.is_action_pressed("Sprint"))```
+	```PhysTick(delta, 0)```
+`````
 
 Create a script for your Playables Node, you may just copy and paste this inside your script, keep in mind the input mapping is assuming the names you see so adjust as you see fit. 
 
