@@ -20,6 +20,7 @@ With all the same implementation as Breakthough.
 # Initial Scene setup
 
 <img width="391" height="148" alt="image" src="https://github.com/user-attachments/assets/1e4f99e0-6a61-4c77-a686-e13f045db924" />
+
 <img width="1200" height="133" alt="image" src="https://github.com/user-attachments/assets/8046656e-9a20-4b7c-8e4a-4c7b91d5c653" />
 
 - Create a scene with the Playables node as the root
