@@ -27,7 +27,8 @@ With all the same implementation as Breakthough.
 - Add both Camera3D and CollisionShape3D as their respective paths in the Playables Node
 
 # Basic Script
-```gdscript
+
+gdscript
 extends Playables
 
 
@@ -41,7 +42,7 @@ func _process(delta: float) -> void:
 	SetJumpFlag(Input.is_action_pressed("Jump"))
 	SetSprintFlag(Input.is_action_pressed("Sprint"))
 	PhysTick(delta, 0)
-```
+
 
 Create a script for your Playables Node, you may just copy and paste this inside your script, keep in mind the input mapping is assuming the names you see so adjust as you see fit. 
 
